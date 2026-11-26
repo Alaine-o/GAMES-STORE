@@ -208,8 +208,8 @@ botaoCompra.addEventListener("click", function() {
     if (confirmar) {
 
         alert(
-            "A Games Store é muito feliz em ter você como cliente!" +
-            "\n\nSua compra simulada foi concluída com sucesso!"
+            "A Games Store está muito feliz em ter você como cliente!" +
+            "\n\nSua compra foi realizada com sucesso!"
         );
 
          carrinho = [];
