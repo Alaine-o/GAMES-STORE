@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Your Games Store</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+
+<header>
+
+    <h1>
+        <img src="imagens/logo-games-store.png" alt="Logo Games Store" id="logo">
+    </h1>
+
+    <div id="icone-carrinho">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span id="quantidade-carrinho">0</span>
+    </div>
+
+    <div id="carrinho">
+
+        <h2>Meu Carrinho:</h2>
+
+        <div id="itens-carrinho"></div>
+
+        <div id="area-cupom">
+
+            <input type="text" id="codigo-cupom" placeholder="Insira seu cupom">
+
+            <button type="button" id="aplicar-cupom">Aplicar</button>
+
+            <p id="mensagem-cupom"></p>
+
+        </div>
+
+        <p id="subtotal">SUBTOTAL: R$ 0,00</p>
+        <p id="frete">FRETE: R$ 20,00</p>
+        <p id="total">TOTAL: R$ 0,00</p>
+
+        <button id="finalizar-compra">
+            Ir para o pagamento
+        </button>
+
+    </div>
+
+</header>
+
+
+<p class="descricao">
+    <strong>Quer conhecer a história por trás de cada jogo? Clique na capa e descubra!</strong>
+</p>
+
+<section id="playstation">
+
+    <div class="lista-jogos">
+
+        <div class="jogo" data-nome="Mortal Kombat" data-preco="249.90">
+            <span class="nome-jogo">Mortal Kombat</span>
+            <p class="preco">R$ 249,90</p>
+            <img src="imagens/mortal-kombat.jpg" width="200" class="imagem-jogo" alt="Capa de Mortal Kombat">
+            <button class="adicionar-carrinho">Adicionar ao carrinho</button>
+        </div>
+
+        <div class="jogo" data-nome="GTA VI (LANÇAMENTO)" data-preco="499.90">
+            <span class="nome-jogo">GTA VI (LANÇAMENTO)</span>
+            <p class="preco">R$ 499,90</p>
+            <img src="imagens/gta-vi.webp" width="200" class="imagem-jogo" alt="Capa de GTA VI">
+            <button class="adicionar-carrinho">Adicionar ao carrinho</button>
+        </div>
+
+        <div class="jogo" data-nome="Assassin's Creed Mirage" data-preco="149.90">
+            <span class="nome-jogo">Assassin's Creed Mirage</span>
+            <p class="preco">R$ 149,90</p>
+            <img src="imagens/assassins-creed.jpg" width="200" class="imagem-jogo" alt="Capa de Assassin's Creed Mirage">
+            <button class="adicionar-carrinho">Adicionar ao carrinho</button>
+        </div>
+
+        <div class="jogo" data-nome="The Last of Us" data-preco="99.99">
+            <span class="nome-jogo">The Last of Us</span>
+            <p class="preco">R$ 99,99</p>
+            <img src="imagens/the-last-of-us.jpg" width="200" class="imagem-jogo" alt="Capa de The Last of Us">
+            <button class="adicionar-carrinho">Adicionar ao carrinho</button>
+        </div>
+
+        <div class="jogo" data-nome="Resident Evil 7" data-preco="199.99">
+            <span class="nome-jogo">Resident Evil 7</span>
+            <p class="preco">R$ 199,99</p>
+            <img src="imagens/resident-evil.jpg" width="200" class="imagem-jogo" alt="Capa de Resident Evil 7">
+            <button class="adicionar-carrinho">Adicionar ao carrinho</button>
+        </div>
+
+        <div class="jogo" data-nome="WWE 2k25" data-preco="299.99">
+            <span class="nome-jogo">WWE 2k25</span>
+            <p class="preco">R$ 299,99</p>
+            <img src="imagens/wwe-2k25.jpg" width="200" class="imagem-jogo" alt="Capa de WWE 2k25">
+            <button class="adicionar-carrinho">Adicionar ao carrinho</button>
+        </div>
+
+    </div>
+
+    <div id="janela-historia">
+
+        <div id="conteudo-historia">
+            <h2 id="titulo-historia"></h2>
+            <p id="texto-historia"></p>
+            <button id="fechar-historia">Fechar</button>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
