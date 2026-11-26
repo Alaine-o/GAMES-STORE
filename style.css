@@ -118,14 +118,10 @@ header h1 {
 
 #itens-carrinho {
     font-size: 17px;
-    font-weight: black;
+    font-weight: normal;
 }
 
-#subtotal{
-       font-size: 13px;
-    font-weight: bold;
-}
-
+#subtotal,
 #frete {
     font-size: 13px;
     font-weight: bold;
@@ -195,6 +191,82 @@ header h1 {
 .remover-item:hover {
     transform: scale(1.1);
 }
+
+
+@media (max-width: 600px) {
+
+    header h1 {
+        max-width: 65%;
+    }
+
+    #logo {
+        width: 100%;
+        max-width: 220px;
+    }
+
+    #icone-carrinho {
+        right: 12px;
+        font-size: 22px;
+    }
+
+    .descricao {
+        font-size: 16px;
+        margin: 25px 12px 30px;
+    }
+
+    .lista-jogos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px 12px;
+        padding: 12px;
+    }
+
+    .jogo {
+        width: 100%;
+        min-width: 0;
+        font-size: 16px;
+    }
+
+    .jogo img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .adicionar-carrinho {
+        max-width: 100%;
+        font-size: 13px;
+        padding: 8px 5px;
+    }
+
+    #carrinho {
+        width: calc(100vw - 24px);
+        right: 12px;
+        box-sizing: border-box;
+        max-height: calc(100vh - 85px);
+        overflow-y: auto;
+    }
+
+    #conteudo-historia {
+        width: calc(100vw - 32px);
+        max-width: 500px;
+        max-height: 85vh;
+        box-sizing: border-box;
+        overflow-y: auto;
+    }
+
+}
+
+@media (max-width: 360px) {
+
+    .lista-jogos {
+        grid-template-columns: 1fr;
+    }
+
+    .jogo {
+        max-width: 250px;
+    }
+
+}
+
 
 
 
